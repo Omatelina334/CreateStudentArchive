@@ -1,0 +1,3 @@
+D:/software/CLion/Tugas/coba/Tugas/zztype/zzztype/#trial/FILE/CreateStudentArchieve/cmake-build-debug/CMakeFiles/CreateStudentArchieve.dir
+D:/software/CLion/Tugas/coba/Tugas/zztype/zzztype/#trial/FILE/CreateStudentArchieve/cmake-build-debug/CMakeFiles/edit_cache.dir
+D:/software/CLion/Tugas/coba/Tugas/zztype/zzztype/#trial/FILE/CreateStudentArchieve/cmake-build-debug/CMakeFiles/rebuild_cache.dir
